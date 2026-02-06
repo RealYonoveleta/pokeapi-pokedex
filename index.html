@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+
+    <link href="style.css" rel="stylesheet">
+
+    <script src="request.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Pokedex</h1>
+        <form id="search-form">
+            <select id="endpoint-select" name="endpoint-select">
+                <option value="pokemon">Pokemons</option>
+                <option value="berry">Berries</option>
+            </select>
+
+            <label for="search" class="sr-only">Search</label>
+            <input type="search" name="search" id="search" placeholder="Name or id">
+            <button type="submit" id="search-button" class="sr-only">Search</button>
+        </form>
+    </header>
+
+    <div id="display"></div>
+
+    <footer id="footer">
+        <button id="prev"></button>
+        <button id="next"></button>
+    </footer>
+</body>
+
+</html>
